@@ -1,0 +1,9 @@
+Bot crontab for Raspberry Pi
+
+```bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games
+
+30 3 * * * cd /home/pi/scripts/;java -jar FindBrokenSPI.jar > task3.txt 2>&1
+45 20 * * 0,3,5 cd /home/pi/scripts/;java -jar ManageMTC.jar > task1.txt 2>&1
+15 5 * * 1,4,6 cd /home/pi/scripts/;java -Xmx256M -jar RemoveBadMTC.jar > task2.txt 2>&1
+```

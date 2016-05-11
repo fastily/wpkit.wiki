@@ -9,4 +9,6 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/gam
 00 1 * * * cd /home/pi/scripts/;java -jar DDNotifier.jar > task6.txt 2>&1
 00 12 * * 2 cd /home/pi/scripts/;java -jar UnflagOI.jar > task4.txt 2>&1
 00 2 * * * cd /home/pi/scripts/;java -jar FindCommonsFFD.jar > task7.txt 2>&1
+00 4 * * 2,4,6 cd /home/pi/scripts/;java -jar FindDelComFFD.jar > task8.txt 2>&1
+00 6,18 * * * cd /home/pi/scripts/;java -jar FindUntaggedDD.jar > untaggedDD.txt 2>&1
 ```

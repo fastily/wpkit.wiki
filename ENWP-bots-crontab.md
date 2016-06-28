@@ -21,6 +21,6 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/gam
 
 # DB Reports
 45 6,18 * * * cd /home/pi/scripts/;java -jar FindUntaggedDD.jar > untaggedDD.txt 2>&1
-45 23 * * * cd /home/pi/scripts/;java -jar FindOrphanedXfD.jar > orphanedXfD.txt 2>&1
+45 23 * * 2 cd /home/pi/scripts/;java -jar FindOrphanedXfD.jar > orphanedXfD.txt 2>&1
 45 22 * * 2 cd /home/pi/scripts/;java -jar TallyLics.jar > tallyLics.txt 2>&1
 ```

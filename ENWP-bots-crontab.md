@@ -8,6 +8,7 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/gam
 00 3 * * * cd /home/pi/scripts/;java -jar DDNotifier.jar > task6.txt 2>&1
 00 5 * * * cd /home/pi/scripts/;java -jar FindCommonsFFD.jar > task7.txt 2>&1
 00 7 * * * cd /home/pi/scripts/;java -jar DateNowCommons.jar > task11.txt 2>&1
+50 23 * * * cd /home/pi/scripts/;java -jar FFDNotifier.jar > task12.txt 2>&1
 
 # Bi-Weekly
 00 2 * * 1,3,5 cd /home/pi/scripts/;java -jar ManageMTC.jar > task1.txt 2>&1
@@ -18,7 +19,7 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/gam
 30 11 * * 0 cd /home/pi/scripts/;java -jar UnflagOI.jar > task4.txt 2>&1
 30 13 * * 0 cd /home/pi/scripts/;java -Xmx512M -jar FindLicConflict.jar > task5.txt 2>&1
 30 15 * * 0 cd /home/pi/scripts/;java -jar FindKeptComFFD.jar > task9.txt 2>&1
-30 17 * * 0 cd /home/pi/scripts/;java -jar FlagOI.jar > task10.txt 2>&1
+# 30 17 * * 0 cd /home/pi/scripts/;java -Xmx512M -jar FlagOI.jar > task10.txt 2>&1
 
 # DB Reports
 45 6,18 * * * cd /home/pi/scripts/;java -jar FindUntaggedDD.jar > untaggedDD.txt 2>&1

@@ -1,3 +1,6 @@
+[Bot](https://en.wikipedia.org/wiki/User:FastilyBot) crontab for Raspberry pi
+
+```bash
 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games
 BOTHOME="/home/pi/scripts"
 
@@ -25,3 +28,4 @@ BOTHOME="/home/pi/scripts"
 45 22 * * 2 cd /home/pi/scripts/;java -jar TallyLics.jar > tallyLics.txt 2>&1
 45 21 * * 2 cd /home/pi/scripts/;java -jar CalcMTCRegex.jar > calcMTCregex.txt 2>&1
 45 20 * * * cd "$BOTHOME" && java -jar BMgr.jar -r 5 > report5.txt 2>&1  # FFDCount
+```

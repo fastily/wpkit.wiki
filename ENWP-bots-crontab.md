@@ -1,7 +1,5 @@
-[Bot](https://en.wikipedia.org/wiki/User:FastilyBot) crontab for Raspberry Pi
-
-```bash
 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games
+BOTHOME="/home/pi/scripts"
 
 # Daily
 00 1 * * * cd /home/pi/scripts/;java -jar FindBrokenSPI.jar > task3.txt 2>&1
@@ -26,4 +24,4 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/gam
 45 23 * * 2 cd /home/pi/scripts/;java -jar FindOrphanedXfD.jar > orphanedXfD.txt 2>&1
 45 22 * * 2 cd /home/pi/scripts/;java -jar TallyLics.jar > tallyLics.txt 2>&1
 45 21 * * 2 cd /home/pi/scripts/;java -jar CalcMTCRegex.jar > calcMTCregex.txt 2>&1
-```
+45 20 * * * cd "$BOTHOME" && java -jar BMgr.jar -r 5 > report5.txt 2>&1  # FFDCount

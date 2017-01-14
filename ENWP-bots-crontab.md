@@ -9,7 +9,7 @@ BOTHOME="/home/pi/scripts"
 00 3 * * * cd /home/pi/scripts/;java -jar DDNotifier.jar > task6.txt 2>&1
 00 5 * * * cd /home/pi/scripts/;java -jar FindCommonsFFD.jar > task7.txt 2>&1
 00 7 * * * cd /home/pi/scripts/;java -jar DateNowCommons.jar > task11.txt 2>&1
-50 23 * * * cd /home/pi/scripts/;java -jar FFDNotifier.jar > task12.txt 2>&1
+50 23 * * * cd "$BOTHOME" && java -jar BMgr.jar -b 12 > task12.txt 2>&1 # FFDNotifier
 
 # Bi-Weekly
 00 2 * * 1,3,5 cd "$BOTHOME" && java -jar BMgr.jar -b 1 > task1.txt 2>&1 # ManageMTC
@@ -23,7 +23,7 @@ BOTHOME="/home/pi/scripts"
 # 30 17 * * 0 cd /home/pi/scripts/;java -Xmx512M -jar FlagOI.jar > task10.txt 2>&1
 
 # DB Reports
-45 6,18 * * * cd /home/pi/scripts/;java -jar FindUntaggedDD.jar > untaggedDD.txt 2>&1
+45 0,6,12,18 * * * cd "$BOTHOME" && java -jar BMgr.jar -r 1 > report1.txt 2>&1 # FindUntaggedDD
 45 23 * * 2 cd /home/pi/scripts/;java -jar FindOrphanedXfD.jar > orphanedXfD.txt 2>&1
 45 22 * * 2 cd /home/pi/scripts/;java -jar TallyLics.jar > tallyLics.txt 2>&1
 45 21 * * 2 cd /home/pi/scripts/;java -jar CalcMTCRegex.jar > calcMTCregex.txt 2>&1

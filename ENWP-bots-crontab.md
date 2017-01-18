@@ -6,9 +6,9 @@ BOTHOME="/home/pi/scripts"
 
 # Daily
 00 1 * * * cd "$BOTHOME" && java -jar BMgr.jar -b 3 > task3.txt 2>&1 # FindBrokenSPI
-00 3 * * * cd /home/pi/scripts/;java -jar DDNotifier.jar > task6.txt 2>&1
+00 3 * * * cd "$BOTHOME" && java -jar BMgr.jar -b 6 > task6.txt 2>&1 # DDNotifier
 00 5 * * * cd /home/pi/scripts/;java -jar FindCommonsFFD.jar > task7.txt 2>&1
-00 7 * * * cd /home/pi/scripts/;java -jar DateNowCommons.jar > task11.txt 2>&1
+00 7 * * * cd "$BOTHOME" && java -jar BMgr.jar -b 11 > task11.txt 2>&1 # DateNowCommons
 50 23 * * * cd "$BOTHOME" && java -jar BMgr.jar -b 12 > task12.txt 2>&1 # FFDNotifier
 
 # Bi-Weekly

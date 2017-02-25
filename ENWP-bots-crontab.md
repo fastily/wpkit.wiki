@@ -13,7 +13,7 @@ BOTHOME="/home/pi/scripts"
 
 # Bi-Weekly
 00 2 * * 1,3,5 cd "$BOTHOME" && java -jar BMgr.jar -b 1 > task1.txt 2>&1 # MTCHelper
-00 4 * * 1,3,5 cd "$BOTHOME" && java -Xmx512M -jar BMgr.jar -b 2 > task2.txt 2>&1 # RemoveBadMTC
+00 4 * * 1,3,5 cd "$BOTHOME" && java -jar BMgr.jar -b 2 > task2.txt 2>&1 # RemoveBadMTC
 00 6 * * 1,3,5 cd "$BOTHOME" && java -jar BMgr.jar -b 8 > task8.txt 2>&1 # FindDelComFFD
 
 # Weekly
